@@ -1,4 +1,5 @@
 Welcome to the thing wiki!
+9/24/17 (log 3) I talked to our client Shawn. I created the page for the project description along with the client information.
 
 9/24/17 (log 2 oops) Talked to Sage about a few games for inspiration, to base our game off of. Some of the games we looked at were Destiny, Elder Scrolls, and Minecraft. We also considered on who might be a good client to talk to.
 
