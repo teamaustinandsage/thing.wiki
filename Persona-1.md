@@ -12,4 +12,4 @@
 
 7. with a goal(s)? To have fun/be entertained, potentially scared if it's a horror game
 
-8. Are the personas different(if more than one)? do they belong to different groups of users of your app? Their reasons to be playing the game differ
+The first persona is teens/young adults, and either male or female. They will probably be students, based on their age, and will hopefully be gamers so they will know what they're doin/enjoy the product. Their goal using our product will be to have a good time and have fun. 
