@@ -1,4 +1,5 @@
 September 24, 2017
+* * * ````
 Didn't realize we needed a new log every week, only every other week, which is why last week's was missing. Last week we met on Monday night during normal class time to discuss more ideas we had about our game. We have made a list of games we would like to emulate/use for inspiration.
 
 Some notable ones are:
