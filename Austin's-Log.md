@@ -1,4 +1,5 @@
-Welcome to the thing wiki!
+10/02/17 We already have unreal engine installed on the VR room's computer so that much is already done, I did that last semester. I looked up what platforms unreal might be limited to, but on their website they cover literally every platform so we aren't limited there in any way (yet ours will be pc). Unreal Engine has most features for editing any source code or portions of the game. It also allows for real-time evaluations of progress and changes done. I do have some previous experience working with it but nothing too in-depth. I only spent some time messing around with a tutorial and playing with that.
+
 9/24/17 (log 3) I talked to our client Shawn. I created the page for the project description along with the client information. Got some details on what he would want to play in a new game.
 
 9/24/17 (log 2 oops) Talked to Sage about a few games for inspiration, to base our game off of. Some of the games we looked at were Destiny, Elder Scrolls, and Minecraft. We also considered on who might be a good client to talk to.
