@@ -1,3 +1,6 @@
+October 8, 2017
+The "Hello World" project was created in Unreal Engine and is ready to be presented tomorrow night.
+
 October 2, 2017
 
 We met over Skype at regular class time and worked on Milestone 4.
