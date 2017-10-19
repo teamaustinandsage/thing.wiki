@@ -1,3 +1,6 @@
+October 19, 2017
+Not much has been done this week because of Fall Break but we have been talking about what we would like to do for our rough design.
+
 October 8, 2017
 The "Hello World" project was created in Unreal Engine and is ready to be presented tomorrow night.
 
