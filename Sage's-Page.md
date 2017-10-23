@@ -1,3 +1,6 @@
+Oct 23, 2017
+Started the coding to allow model to move around the board using keyboard inputs, and have been drawing/further brainstorming setting, game play, and various other game elements.  
+
 October 19, 2017
 Not much has been done this week because of Fall Break but we have been talking about what we would like to do for our rough design.
 
