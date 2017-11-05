@@ -1,3 +1,8 @@
+Nov 5, 2017
+Met in VR lab and worked on creating actual in-game versions of HUD, Main Menu, and a Pause menu. Some of these have been coded for functionality, some are just visual that will eventually be coded. We also created a level map in MS Paint which we will be creating in Unreal Engine in the near future. Game's working title is "The Thing", will probably change as more plot/narrative is developed.
+
+We made the screens, then screenshot and cropped them to create PNGs of the screens.
+
 Oct 23, 2017
 Started the coding to allow model to move around the board using keyboard inputs, and have been drawing/further brainstorming setting, game play, and various other game elements.  
 
