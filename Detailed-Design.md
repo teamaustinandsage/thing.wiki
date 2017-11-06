@@ -14,4 +14,6 @@ https://user-images.githubusercontent.com/31424117/32420084-db083212-c24a-11e7-8
 
 This is the in-game pause menu
 
+https://user-images.githubusercontent.com/31424117/32470133-b8376970-c31b-11e7-9bfc-183fd6c01ee6.png
+
 All images represent a screen that will 1920x1080.
