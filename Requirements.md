@@ -1,5 +1,5 @@
-1. Menus function correctly
-2. HUD updates correctly
+1. Launch game
+2. 
 
 
 
