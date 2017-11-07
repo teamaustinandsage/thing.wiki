@@ -2,6 +2,6 @@
 2. Collisions with environment
 3. Bullet Collisions
 4. HUD updates correctly
-5. Player animations
-6. AI interactions/behavior
+
+
 
