@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/31424117/32420081-dae7ffe2-c24a-11e7-861a-d9022c49f627.png
+![](https://user-images.githubusercontent.com/31424117/32420081-dae7ffe2-c24a-11e7-861a-d9022c49f627.png)https://user-images.githubusercontent.com/31424117/32420081-dae7ffe2-c24a-11e7-861a-d9022c49f627.png
 
 This is how the in-game HUD looks
 
