@@ -15,3 +15,5 @@ This screen shows a little further in the same level.
 
 ![](https://user-images.githubusercontent.com/31869122/32754539-b4b4f9fe-c896-11e7-83ad-9afbdb1c4735.png)
 This last picture shows the in game pause menu, allowing the player to continue playing or to exit back to the main menu if they desire.
+
+Almost all of the code is event-based, so when "this" button is pressed, "this other" thing will happen. Variables, such as player health or ammunition, are all generally considered as public or global variables, meaning they can easily be called and used anywhere else in the coding as needed and little extra effort is needed to use a variable in a new spot.
