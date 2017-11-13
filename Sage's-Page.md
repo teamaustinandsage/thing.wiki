@@ -1,3 +1,6 @@
+Nov 13, 2017 
+Worked on Architecture Milestone, took some more screenshots and put them in order of occurrence in the game. gave context and explained their role and the flow of screens. Didn't do any more world building or coding this week.
+
 Nov 5, 2017
 Met in VR lab and worked on creating actual in-game versions of HUD, Main Menu, and a Pause menu. Some of these have been coded for functionality, some are just visual that will eventually be coded. We also created a level map in MS Paint which we will be creating in Unreal Engine in the near future. Game's working title is "The Thing", will probably change as more plot/narrative is developed.
 
