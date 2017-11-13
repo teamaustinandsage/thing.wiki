@@ -1,3 +1,6 @@
+In the pictures below, you will see the flow of screens a typical player will go through and the order they will typically see them appear in the finished game.
+
+
 ![scap2](https://user-images.githubusercontent.com/31869122/32754304-e2a9b616-c895-11e7-8be7-764d8b1e44b1.png)
 This is the first screen players will see when starting the game. They will have the option to start the game, quit the game, and the Options button. The options button will cause the menu to disappear and a new menu to appear to alter in game settings.
 
