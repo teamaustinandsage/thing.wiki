@@ -1,3 +1,6 @@
+Nov 20, 2017
+Downloaded the Github repository app and uploaded code to the repository. Worked on the world map a bit more.All of the code we've world on so far has been with each other and neither of us has done an actual coding in the game without the other since the only computer we are able to use is in the VR lab.
+
 Nov 13, 2017 
 Worked on Architecture Milestone, took some more screenshots and put them in order of occurrence in the game. gave context and explained their role and the flow of screens. Didn't do any more world building or coding this week.
 
