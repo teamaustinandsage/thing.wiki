@@ -1,3 +1,7 @@
+12/3/2017 We fixed and added animation to the arms. We also created animation for the 3rd person view of people. We still need to correlate shooting with the ammo and a reload as well as add a weapon to the hands. Then we started implementing AI to the map. Along with setting up their paths and behavioral tree. 
+
+11/25/2017 We added projectiles and started getting them to scale. We worked on the collision with projectiles and the environment, but we ran into some issues. We need to fletch them out because we can have them bounce off of the walls and obstacles but then the player will fall through the floor. Or it will be the other case where you can shoot through everything but not fall.
+
 11/20/2017 We finished up some more of the code and made sure it was working correctly. We also uploaded the code to github correctly now. Also built on to the world some more and tested some of the controls code as well. next week we plan to fix arms and continue building on to the world and slowly adding some more functions into the environment.
 
 11/13/2017 We took some more screen shots of the menus and uploaded them to github. We added a little bit more to the world, just building on to it wise. Setup the github thing for uploading the code we have so far.
