@@ -1,3 +1,11 @@
+Dec 2, 2017
+Finally got the AI animation to work, added a gun, and fixed a lot of the world. We still need to fix the projectile collision, and for some reason it shoots twice. We want to add projectiles from the AI instead of them just chasing you. 
+
+Need to add audio/sound effects.
+
+Nov 27, 2017
+Fixed the arms!
+
 Nov 20, 2017
 Downloaded the Github repository app and uploaded code to the repository. Worked on the world map a bit more.All of the code we've world on so far has been with each other and neither of us has done an actual coding in the game without the other since the only computer we are able to use is in the VR lab.
 
