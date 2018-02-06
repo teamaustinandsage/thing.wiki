@@ -1,5 +1,5 @@
 Feb 5, 2018
-Figured out what needs to be done to complete the game, and made a schedule to get things finished.
+Figured out what needs to be done to complete the game, and made a schedule to get things finished. Got wall collision fixed.
 
 Dec 2, 2017
 Finally got the AI animation to work, added a gun, and fixed a lot of the world. We still need to fix the projectile collision, and for some reason it shoots twice. We want to add projectiles from the AI instead of them just chasing you. 
