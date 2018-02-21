@@ -1,3 +1,9 @@
+Feb 19, 2018
+Expanded the level finally (need to add walls), remade To-Do list.
+
+Feb 13, 2018
+We decided to change our game from an FPS to a survival horror game. The gun, shooting mechanics, hit boxes, and collision physics do not seem to want to work with us and at this point it is not worth the hassle to us.
+
 Feb 5, 2018
 Figured out what needs to be done to complete the game, and made a schedule to get things finished. Got wall collision fixed.
 
