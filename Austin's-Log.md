@@ -1,3 +1,9 @@
+2/20/2018 Worked on some AI interaction, getting attacks and states into the controller for them. Still have a lot to finish on getting it to work and setting up all the events correctly. I'm going to be mainly working on this as well as checking out menu problems.
+
+2/13/2018 We decided to switch the game over to survival horror. Started implementing weapons and getting graphics for the AI. Added more onto the world. Plan to figure out how to get menus to work on load into the game.
+
+2/5/2018 We built on to the world. Worked on getting collision to work correctly on all floors, walls and ceilings. Need to finish map completely and are looking to do that next. Fixed some other minor graphical issues with the environment. 
+
 12/3/2017 We fixed and added animation to the arms. We also created animation for the 3rd person view of people. We still need to correlate shooting with the ammo and a reload as well as add a weapon to the hands. Then we started implementing AI to the map. Along with setting up their paths and behavioral tree. 
 
 11/25/2017 We added projectiles and started getting them to scale. We worked on the collision with projectiles and the environment, but we ran into some issues. We need to fletch them out because we can have them bounce off of the walls and obstacles but then the player will fall through the floor. Or it will be the other case where you can shoot through everything but not fall.
