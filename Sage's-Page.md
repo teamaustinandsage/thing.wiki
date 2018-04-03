@@ -1,4 +1,9 @@
-Feb. 20-March 31st 2018
+April 3, 2018
+Added flashlight, made stuff maze-y. 
+
+THINGS THAT NEED ATTENTION: AI!
+
+Feb 20-March 31, 2018
 Did group testing with other groups to test for bugs, and provide basic feedback. Made anew to-do list and reworked the game to work as a survival horror game. Reworked lighting, AI, menu, added music, changed level layout.
 
 THINGS THAT NEED ATTENTION:
