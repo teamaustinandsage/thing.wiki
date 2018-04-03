@@ -1,3 +1,14 @@
+3/29/18 Was busy with work this week and got in an accident, did not make any progress on anything. Stressful will find time to figure out all the AI stuff. 
+  
+3/22/18 Added a flashlight for player visibility, messed around with light width and brightness till we got it where we wanted it. Added obstacles and fixed some places where AI catches on environment. No progress was made on AI changes.
+
+3/14/18 Added music to the game, same song repeating. Added textures to everything. Looked into animations needed for AI but not implemented. AI collision with player NEEDS to get done. Considering attack animation with AI changes.
+
+
+3/7/18 Got menus to work and fixed once you load in to actually be able to use the controls. Started to rework AI ran into some issues. AI collision for death and respawning needs to be figured out. Lightning got changed to make everything darker.
+
+3/1/28 First group testing. Worked on debugging the menu issue and getting the game to load correctly. Worked on some world building and rearrangement. Need to finally fix menu and game load issue.
+
 2/20/2018 Worked on some AI interaction, getting attacks and states into the controller for them. Still have a lot to finish on getting it to work and setting up all the events correctly. I'm going to be mainly working on this as well as checking out menu problems.
 
 2/13/2018 We decided to switch the game over to survival horror. Started implementing weapons and getting graphics for the AI. Added more onto the world. Plan to figure out how to get menus to work on load into the game.
