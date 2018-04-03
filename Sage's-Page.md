@@ -1,5 +1,5 @@
 April 3, 2018
-Added flashlight, made stuff maze-y. 
+Added flashlight, made stuff maze-y. Added textures to the rest of the walls, fixed the rest of the lighting (removed the lighting), fixed some of the AI pathing (they were getting stuck on stuff).
 
 THINGS THAT NEED ATTENTION: AI!
 
@@ -7,7 +7,7 @@ Feb 20-March 31, 2018
 Did group testing with other groups to test for bugs, and provide basic feedback. Made anew to-do list and reworked the game to work as a survival horror game. Reworked lighting, AI, menu, added music, changed level layout.
 
 THINGS THAT NEED ATTENTION:
-Some small Ai hiccups, AI animation, AI collision.
+Some small AI hiccups, AI animation, AI collision.
 
 Feb 19, 2018
 Expanded the level finally (need to add walls), remade To-Do list.
