@@ -1,3 +1,9 @@
+4/17/2018 Figured out packaging of the project for allowing others to play and download. We also fixed a minor issue on launching the game and AI not following. Added a sign with some text so you know where to go to actually "win".
+
+4/10/2018 Made it so there is collision with the enemy and upon collision to re-spawn the player. It also has a death message. Fixed the win condition to return you to the main menu. Finished the maze and created a jumping challenge to finish the game. Music was also added to the "winner's room".
+
+4/3/2018 Textured and added more walls to create more of a maze. Added and fixed some lighting issues. We also corrected AI pathing and worked out how to "win" the game.
+
 3/29/18 Was busy with work this week and got in an accident, did not make any progress on anything. Stressful will find time to figure out all the AI stuff. 
   
 3/22/18 Added a flashlight for player visibility, messed around with light width and brightness till we got it where we wanted it. Added obstacles and fixed some places where AI catches on environment. No progress was made on AI changes.
