@@ -1,3 +1,12 @@
+April 24, 2018
+We polished and packaged the game, made the website, and recorded the promo video.
+
+April 17, 2018
+Added music cues. Completely reworked AI animations, pathing, and reskinned and textured it. 
+
+April 10, 2018
+Continued making map maze-y, fixed lighting
+
 April 3, 2018
 Added flashlight, made stuff maze-y. Added textures to the rest of the walls, fixed the rest of the lighting (removed the lighting), fixed some of the AI pathing (they were getting stuck on stuff).
 
